@@ -1,0 +1,19 @@
+# Control de versiones
+.git
+.gitignore
+
+# Documentación
+README.md
+
+# Temporales
+.temp/
+*.tmp
+*.log
+
+# Docker
+.dockerignore
+docker-compose.yaml
+
+# IDE
+.vscode/
+.idea/

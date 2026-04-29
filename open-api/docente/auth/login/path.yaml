@@ -1,0 +1,49 @@
+post:
+  tags:
+    - Autenticación
+  summary: Inicio de sesión
+  description: Endpoint para que el docente inicie sesión y obtenga un token de acceso
+  operationId: iniciarSesion
+  requestBody:
+    required: true
+    content:
+      application/json:
+        schema:
+          $ref: "./schemas/LoginRequest.yaml"
+  responses:
+    "200":
+      description: Autenticación exitosa
+      content:
+        application/json:
+          schema:
+            $ref: "./schemas/LoginResponse.yaml"
+          examples:
+            default:
+              $ref: "./responses/response-200.yaml"
+    "400":
+      description: Datos de entrada inválidos
+      content:
+        application/json:
+          schema:
+            $ref: "./schemas/ErrorResponse.yaml"
+          examples:
+            default:
+              $ref: "./responses/response-400.yaml"
+    "401":
+      description: Credenciales incorrectas
+      content:
+        application/json:
+          schema:
+            $ref: "./schemas/ErrorResponse.yaml"
+          examples:
+            default:
+              $ref: "./responses/response-401.yaml"
+    "500":
+      description: Error interno del servidor
+      content:
+        application/json:
+          schema:
+            $ref: "./schemas/ErrorResponse.yaml"
+          examples:
+            default:
+              $ref: "./responses/response-500.yaml"

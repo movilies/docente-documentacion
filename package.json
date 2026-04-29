@@ -1,0 +1,14 @@
+{
+  "name": "openapi-prism-mock-docker",
+  "version": "1.0.0",
+  "description": "Boilerplate to run any OpenAPI 3.1 REST API as a local mock server using Prism + Nginx + Docker.",
+  "scripts": {
+    "generate:docente": "swagger-cli bundle open-api/docente/api-docente.yaml -o open-api/docente/api-docente.json -t json",
+    "generate:all": "npm run generate:docente",
+    "generate:json": "npm run generate:docente",
+    "convert:yaml": "swagger-cli bundle open-api/docente/api-docente.json -o open-api/docente/api-docente.yaml -t yaml"
+  },
+  "devDependencies": {
+    "@apidevtools/swagger-cli": "^4.0.4"
+  }
+}

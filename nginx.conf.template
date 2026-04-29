@@ -1,0 +1,40 @@
+worker_processes auto;
+
+events {
+    worker_connections 1024;
+}
+
+http {
+    server {
+        listen ${PORT};
+        server_name localhost;
+
+        # MOCKOON — API Docente (puerto 3021)
+        location /mockoon/docente/ {
+            if ($request_method = 'OPTIONS') { add_header 'Access-Control-Allow-Origin' '*'; add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS, PUT, DELETE, PATCH'; add_header 'Access-Control-Allow-Headers' 'DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization'; add_header 'Access-Control-Max-Age' 1728000; add_header 'Content-Type' 'text/plain; charset=utf-8'; add_header 'Content-Length' 0; return 204; }
+            proxy_pass http://127.0.0.1:3021/mockoon/docente/;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+        }
+
+
+        # Proveer el frontend estático de Swagger UI alojado en /app/public/
+        location = / {
+            root /app/public;
+            index index.html;
+            try_files /index.html =404;
+        }
+
+        # Permitir que Swagger (o cualquier consumidor) recupere los YAML para renderizar
+        location /apis/ {
+            alias /app/apis/;
+            add_header 'Access-Control-Allow-Origin' '*';
+        }
+
+        # Ruta de chequeo de salud requerida generalmente por Load Balancers / Render
+        location /ping {
+            access_log off;
+            return 200 'pong';
+        }
+    }
+}

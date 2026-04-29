@@ -1,0 +1,3 @@
+summary: "Parametro idDocente ausente o invalido"
+value:
+  $ref: "../data/data-400.json"

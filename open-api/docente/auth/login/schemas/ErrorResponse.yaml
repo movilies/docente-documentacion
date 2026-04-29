@@ -1,0 +1,12 @@
+type: object
+required:
+  - status
+  - message
+properties:
+  status:
+    type: integer
+    format: int32
+    description: Código HTTP del error
+  message:
+    type: string
+    description: Descripción del error

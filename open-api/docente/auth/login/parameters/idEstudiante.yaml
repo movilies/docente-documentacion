@@ -1,0 +1,8 @@
+name: idDocente
+in: query
+required: true
+description: Identificador único del docente
+schema:
+  type: string
+  minLength: 1
+example: "3333"

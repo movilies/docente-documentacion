@@ -1,0 +1,13 @@
+services:
+  api-mocks:
+    build: .
+    ports:
+      - "8090:80"
+    environment:
+      - PORT=80
+    restart: unless-stopped
+    develop:
+      watch:
+        - action: sync+restart
+          path: ./open-api
+          target: /app/apis

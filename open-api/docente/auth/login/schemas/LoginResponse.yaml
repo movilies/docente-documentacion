@@ -1,0 +1,21 @@
+type: object
+properties:
+  token:
+    type: string
+    description: Token JWT para autenticación en otros endpoints
+    example: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+  usuario:
+    type: object
+    properties:
+      id:
+        type: string
+        example: "12345" 
+      nombre:
+        type: string
+        example: "Juan Pérez"
+      email:
+        type: string
+        example: "docente@universidad.edu.co"
+      rol:
+        type: string
+        example: "docente"

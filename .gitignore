@@ -1,0 +1,24 @@
+._*
+.DS_Store
+.~lock.*
+/.obsidian/workspace.json
+
+# Temporales
+.temp/
+*.tmp
+*.log
+
+# Node
+node_modules/
+package-lock.json
+
+# Variables de entorno
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db

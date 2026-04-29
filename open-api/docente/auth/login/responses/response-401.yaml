@@ -1,0 +1,3 @@
+summary: "Error de autenticación - Credenciales incorrectas"
+value:
+  $ref: "../data/data-401.json"

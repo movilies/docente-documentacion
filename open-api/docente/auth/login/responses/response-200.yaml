@@ -1,0 +1,3 @@
+summary: "Respuesta exitosa de inicio de sesión"
+value:
+  $ref: "../data/data-200.json"

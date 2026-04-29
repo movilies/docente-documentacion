@@ -1,0 +1,9 @@
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6Ikp1YW4gU2ViYXN0aWFuIiwiZXhwIjoyMDQ5MTYyMjYwfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c",
+  "usuario": {
+    "id": "12345",
+    "nombre": "Juan Pérez",
+    "email": "docente@universidad.edu.co",
+    "rol": "docente"
+  }
+}

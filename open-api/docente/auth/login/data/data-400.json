@@ -1,0 +1,4 @@
+{
+  "message": "Datos de entrada inválidos. El campo email es requerido.",
+  "status": 400
+}

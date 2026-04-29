@@ -1,0 +1,15 @@
+type: object
+required:
+  - email
+  - password
+properties:
+  email:
+    type: string
+    format: email
+    description: Correo electrónico del docente
+    example: "docente@universidad.edu.co"
+  password:
+    type: string
+    format: password
+    description: Contraseña del docente
+    example: "password123"

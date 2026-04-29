@@ -1,0 +1,3 @@
+summary: "Error interno del servidor"
+value:
+  $ref: "../data/data-500.json"

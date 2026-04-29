@@ -1,0 +1,33 @@
+openapi: 3.1.0
+info:
+  title: API Docente
+  description: API para consulta de información académica del docente
+  version: "1.0"
+  contact:
+    name: Equipo Desarrollo Docente
+    email: dev-docente@universidad.edu.co
+x-api-id: api-docente-v1
+servers:
+  - url: "http://localhost:8090/mockoon/docente"
+    description: Servidor Mockoon (desarrollo)
+  - url: "https://api.universidad.edu.co/docente"
+    description: Servidor backend real (produccion)
+tags:
+  - name: Autenticación
+    description: Endpoints relacionados con el acceso y seguridad
+paths:
+  /auth/login:
+    $ref: "./auth/login/path.yaml"
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Auth_Login_LoginRequest:
+      $ref: "./auth/login/schemas/LoginRequest.yaml"
+    Auth_Login_LoginResponse:
+      $ref: "./auth/login/schemas/LoginResponse.yaml"
+    Auth_Login_ErrorResponse:
+      $ref: "./auth/login/schemas/ErrorResponse.yaml"

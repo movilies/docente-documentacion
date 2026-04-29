@@ -1,0 +1,3 @@
+summary: "Docente no encontrado"
+value:
+  $ref: "../data/data-404.json"
